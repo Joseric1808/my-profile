@@ -1,0 +1,76 @@
+/*Colors and fonts */
+
+
+body{
+
+	background: rgb(122, 167, 230 / 1.0);
+	color: rgb(30, 30, 30 / 1.0);
+	font-family: Helvetica;
+	font-size: 17px;
+}
+h1, h2, h3 {
+	font-family: Arial;
+}
+h1{
+	color: darkred;
+	font-size: 30px;
+	font-weight: bold;
+}
+h2{
+	color: #020b96;
+	font-size: 20px;
+	font-weight: bold;
+}
+a{
+	text-decoration: none;
+	color: #3b3c4a;
+}
+a:hover{
+	color:#7c7e99 ;
+}
+/*Custom design with class*/
+.container {
+	width: 700px;
+	margin: 40px auto;
+	text-align: center;
+}
+.card-white{
+	background-color: lightgray;
+	padding: 40px;
+	box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.1);
+	border-radius: 4px;
+	margin: 20px 0px;
+	text-align: center;
+}
+.img-circle{
+	border-radius: 50%;
+}
+.btn-blue{
+	background-color: #1999d4;
+	color: white;
+	padding: 15px 20px;
+	border-radius: 4px;
+}
+.btn-blue:hover {
+	background-color: #033952;
+	color: white;
+}
+.list-inline {
+	list-style: none;
+	padding-left: 0px;
+}
+.list-inline li {
+	display: inline;
+	padding: 10px;
+}
+.list-inline i {
+	font-size: 50px;
+	color: rgb(230, 230, 230 / 1.0);
+}
+.list-inline i:hover {
+	font-size: 50px;
+	color: rgb(230,230,230);
+}
+#introduction p {
+	margin-bottom: 40px;
+}
